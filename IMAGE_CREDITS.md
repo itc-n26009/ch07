@@ -31,12 +31,13 @@
 - Changes: Resized to 1920px width and JPEG recompression.
 
 ## ogp.jpg
-- Title: El salar.jpg
-- Author: Panquequesitos
+- Title: Efecto espejo - Salar de Uyuni.jpg
+- Author: Florencia Veres
 - License: CC BY-SA 4.0
 - License URL: https://creativecommons.org/licenses/by-sa/4.0/
-- Source: https://commons.wikimedia.org/wiki/File:El_salar.jpg
+- Source: https://commons.wikimedia.org/wiki/File:Efecto_espejo_-_Salar_de_Uyuni.jpg
 - Changes: Resized, center-cropped to 1200x630 and JPEG recompression.
+- Modified image license: CC BY-SA 4.0
 
 ## moon.jpg
 - Title: Efecto espejo - Salar de Uyuni.jpg
@@ -67,5 +68,5 @@
 - Author: Pedro Szekely
 - License: CC BY 2.0
 - License URL: https://creativecommons.org/licenses/by/2.0/
-- Source: https://commons.wikimedia.org/wiki/File:Hexagons,_Salar_de_Uyuni,_Bolivia_\(2086104060\).jpg
+- Source: https://commons.wikimedia.org/wiki/File:Hexagons,_Salar_de_Uyuni,_Bolivia_%282086104060%29.jpg
 - Changes: None
